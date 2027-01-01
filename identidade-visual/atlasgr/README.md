@@ -1,45 +1,48 @@
-# AtlasGR - pack de identidade visual
+# Birthub 360 - pack de identidade visual
 
-Este diretório reúne os arquivos e regras de aplicação identificados no **Manual de Identidade Visual - Atlas, versão 1.0, maio de 2021**. Use este README como checklist; em caso de dúvida, prevalece o manual oficial.
+Este diretório reúne os tokens e as regras de aplicação da identidade visual do **Birthub 360**. Use este README como checklist; em caso de dúvida, prevalece o `DESIGN.md` do Birthub-360.
+
+> Pendente: os arquivos de logo/ícone/padrão herdados nas subpastas `logos/`, `icones/` e `padroes/` ainda aguardam substituição pelos assets oficiais do Birthub 360 e renomeação das pastas/arquivos. Os tokens, a paleta, a tipografia e o preview já usam a identidade Birthub 360.
 
 ## Uso rápido
 
-- Priorize `logos/atlasgr-logo-principal-positivo.svg` em fundos claros.
-- Em fundos escuros, use `logos/atlasgr-logo-principal-negativo.svg`.
-- Use a versão com assinatura apenas quando a mensagem **Segurança e Inteligência Logística** for necessária.
-- Para favicon, avatar ou app, use `icones/atlasgr-simbolo.svg` ou os PNGs quadrados.
-- Importe `tokens/atlasgr.css` em projetos web ou use `tokens/atlasgr.json`/`tokens/atlasgr.ts` em outras stacks.
+- Importe a folha de tokens CSS da subpasta `tokens/` em projetos web, ou os objetos JSON/TypeScript da mesma subpasta em outras stacks.
+- Para favicon, avatar ou app, use o emblema orbital do Birthub 360 (anel cônico azul/rosa/dourado).
+- Gradiente de assinatura: `linear-gradient(135deg, #00D4FF 0%, #FF2D9B 50%, #FFC107 100%)`.
 
 ## Paleta oficial
 
-| Papel | Cor | HEX | RGB | CMYK | Pantone |
-| --- | --- | --- | --- | --- | --- |
-| Primária | Laranja Atlas | `#FF5618` | 255, 86, 24 | 0, 84, 100, 0 | 172 C |
-| Primária | Branco | `#FFFFFF` | 255, 255, 255 | 0, 0, 0, 0 | 000 C |
-| Primária | Grafite | `#333333` | 51, 51, 51 | 73, 67, 65, 80 | 447 C |
-| Secundária | Amarelo | `#FFC500` | 255, 197, 0 | 0, 26, 100, 0 | 109 C |
-| Secundária | Laranja médio | `#FF8008` | 255, 128, 8 | 0, 6, 100, 0 | 151 C |
-| Secundária | Laranja apoio | `#FF6B10` | 255, 107, 16 | 0, 75, 100, 0 | 2018 C |
+| Papel | Cor | HEX | RGB |
+| --- | --- | --- | --- |
+| Primária | Azul Neon | `#00D4FF` | 0, 212, 255 |
+| Primária | Rosa Neon | `#FF2D9B` | 255, 45, 155 |
+| Destaque | Dourado Neon | `#FFC107` | 255, 193, 7 |
+| Claro (AA) | Azul | `#0284C7` | 2, 132, 199 |
+| Claro (AA) | Rosa | `#D91B7C` | 217, 27, 124 |
+| Fundo dark | Preto Neon | `#0D0D0D` | 13, 13, 13 |
+| Superfície dark | Cards | `#14141A` | 20, 20, 26 |
+| Texto dark | Branco Neon | `#F8F9FF` | 248, 249, 255 |
+| Fundo light | Canvas Claro | `#F8FAFC` | 248, 250, 252 |
+| Texto light | Azul Escuro | `#0B132B` | 11, 19, 43 |
 
 ## Tipografia
 
-- Primária: **Mont** - Black, Heavy, Bold, SemiBold, Regular e Light.
-- Secundária: **Montserrat** - Black, Bold, SemiBold, Medium, Regular e Light.
-- Use Montserrat como alternativa em papelaria, materiais editoriais, títulos, textos longos ou quando houver restrição de fontes em navegadores.
+- Display: **Sora** - títulos, heros, botões de ação e números de destaque (400, 600, 700, 800).
+- Interface: **Inter** - menus, tabelas, modais e formulários, com `font-feature-settings: "cv05", "cv11", "ss01"`.
+- Mono: **IBM Plex Mono** - dados tabulares, contadores, logs e badges técnicos.
 - Consulte `fontes/README.md` antes de distribuir arquivos de fonte.
 
 ## Regras do logo
 
-- Área de proteção: mantenha livre, em todos os lados, o espaço definido pela altura do símbolo; o diagrama do manual detalha os meios módulos laterais.
+- Área de proteção: mantenha livre, em todos os lados, o espaço definido pela altura do símbolo.
 - Redução mínima digital: símbolo `14 px`, logo principal `56 px` e versão com assinatura `114 px` de largura.
-- Aplicativo mobile: o manual exemplifica ícones em `40 px`, `60 px` e `80 px`.
+- Aplicativo mobile: ícones em `40 px`, `60 px` e `80 px`.
 - Use positivo/negativo, monocromático, preto e branco ou tons de cinza quando a reprodução das cores institucionais não for possível.
-- Em fotografia, escolha a versão com maior contraste. Pode-se usar forma, grafismo, textura, degradê ou cor de apoio atrás da marca, sem alterar o logo.
+- Em fotografia, escolha a versão com maior contraste, sem alterar o logo.
 
 ## Nunca faça
 
 - Não altere as cores do arquivo oficial.
-- Não aplique gradiente no logo.
 - Não distorça, desmembre ou rotacione.
 - Não transforme em outline.
 - Não aplique filtros ou efeitos.
@@ -47,19 +50,9 @@ Este diretório reúne os arquivos e regras de aplicação identificados no **Ma
 
 ## Conteúdo do pack
 
-- `logos/`: versões vetoriais SVG e exportações PNG transparentes.
-- `icones/`: símbolo oficial em SVG e PNG quadrado de 14 a 512 px.
-- `padroes/`: grafismos editáveis inspirados nas aplicações autorizadas do manual.
-- `tokens/`: variáveis CSS e objetos JSON/TypeScript.
+- `logos/`: versões vetoriais SVG e exportações PNG transparentes (pendente de troca de assets).
+- `icones/`: símbolo em SVG e PNG quadrado de 14 a 512 px (pendente de troca de assets).
+- `padroes/`: grafismos editáveis (pendente de troca de assets).
+- `tokens/`: variáveis CSS e objetos JSON/TypeScript do Birthub 360.
 - `fontes/`: orientação de licenças e aquisição.
 - `preview.html`: prancha local para conferência rápida.
-
-## Referência no manual
-
-- Logo e construção: páginas 6-12.
-- Fundos e versões: páginas 13-17.
-- Usos incorretos: página 18.
-- Cores: páginas 19-20.
-- Tipografia: páginas 21-22.
-- Elementos gráficos: página 23.
-

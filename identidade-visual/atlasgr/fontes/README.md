@@ -1,20 +1,23 @@
-# Fontes AtlasGR
+# Fontes Birthub 360
 
-## Mont - família primária
+## Sora - display
 
-A Mont é uma fonte comercial. O próprio manual informa que a licença deve ser adquirida e que o compartilhamento sem compra constitui pirataria; por isso, os binários não foram copiados para este pack.
+Títulos (H1-H6), heros de impacto, botões de ação e números de destaque. Pesos: 400, 600, 700 e 800, com tracking `-0.02em`.
 
-Fonte oficial indicada pelo manual: <https://www.fontfabric.com/fonts/mont>
+Fonte oficial: <https://fonts.google.com/specimen/Sora>
 
-Pesos necessários: Black, Heavy, Bold, SemiBold, Regular e Light.
+## Inter - interface
 
-## Montserrat - família secundária
+Interface de alta densidade (menus, tabelas, modais, formulários), com `font-feature-settings: "cv05", "cv11", "ss01"` e tracking `-0.012em`.
 
-A Montserrat é gratuita e deve substituir a Mont quando houver restrição técnica ou de licenciamento.
+Fonte oficial: <https://fonts.google.com/specimen/Inter>
 
-Fonte oficial indicada pelo manual: <https://fonts.google.com/specimen/Montserrat>
+## IBM Plex Mono - dados
 
-Pesos necessários: Black (900), Bold (700), SemiBold (600), Medium (500), Regular (400) e Light (300).
+Dados tabulares, contadores, logs e badges técnicos. Pesos: 400, 500 e 600.
 
-Para uso web conectado, importe `montserrat-web.css`. Para ambiente offline, baixe os arquivos no Google Fonts e hospede-os no próprio projeto respeitando a licença que acompanha a família.
+Fonte oficial: <https://fonts.google.com/specimen/IBM+Plex+Mono>
 
+## Uso web
+
+Para uso web conectado, importe a folha web de fontes desta pasta. Para ambiente offline, baixe os arquivos no Google Fonts e hospede-os no próprio projeto respeitando a licença que acompanha cada família (todas gratuitas).

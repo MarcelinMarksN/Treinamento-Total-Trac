@@ -11,8 +11,8 @@ Este Design System atua como o "centro de comando corporativo moderno" da empres
 ## 2. Personalidade
 A personalidade do Design System transmite profissionalismo corporativo com toques de inovação e tecnologia avançada.
 - **Tom de Voz**: Direto, encorajador e preciso.
-- **Atmosfera**: Ambiente de alto desempenho e inteligência logística.
-- **Identidade Visual**: Focada em contrastes fortes entre nossa paleta de Laranja institucional e Cinza Escuro (Grafite).
+- **Atmosfera**: Ambiente de alto desempenho e inteligência comercial.
+- **Identidade Visual**: Focada em contrastes fortes entre nossa paleta neon do Birthub 360 (azul #00D4FF, rosa #FF2D9B e dourado #FFC107 sobre canvas escuro #0D0D0D).
 
 ## 3. Direção de Arte
 A direção de arte é inspirada pelas melhores e mais refinadas interfaces do mercado B2B, incluindo:
@@ -24,13 +24,16 @@ A direção de arte é inspirada pelas melhores e mais refinadas interfaces do m
 ## Fundações Visuais
 
 ### Tipografia
-- **Primária**: Mont (para títulos e destaque visual).
-- **Secundária**: Montserrat (para corpo e interfaces densas em texto).
+- **Display**: Sora (para títulos e destaque visual).
+- **Interface**: Inter (para corpo e interfaces densas em texto).
+- **Mono**: IBM Plex Mono (para dados tabulares e badges técnicos).
 Escalas tipográficas foram definidas para Display, Hero, H1-H4, Body Large, Body, Small, Caption, Label, e Code.
 
 ### Cores
-- **Primária**: Laranja (#FF5618)
-- **Secundária**: Cinza Escuro / Grafite (#333333)
+- **Primária**: Azul Neon (#00D4FF; claro AA #0284C7)
+- **Secundária**: Rosa Neon (#FF2D9B; claro AA #D91B7C)
+- **Destaque**: Dourado Neon (#FFC107)
+- **Canvas**: Preto Neon (#0D0D0D) / Canvas Claro (#F8FAFC)
 Cores semânticas (sucesso, aviso, erro, informação) acompanham a paleta para comunicação visual precisa.
 
 ### Grid e Espaçamento

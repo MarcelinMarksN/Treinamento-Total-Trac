@@ -13,7 +13,7 @@ To maintain the **TRAINING PLATFORM ENTERPRISE DESIGN SYSTEM 2026** as a premium
 2. **Requesting a New Component**:
    If a needed component or visual pattern truly does not exist in the Design System:
    - **Step 1:** Do not write it locally in your feature branch.
-   - **Step 2:** Open a formal "Design System Component Request" Issue in the repository. Provide the context, use case, and verify it aligns with the institutional palette (Orange #FF5618 / Dark Gray #333333) and typography (Mont / Montserrat).
+   - **Step 2:** Open a formal "Design System Component Request" Issue in the repository. Provide the context, use case, and verify it aligns with the Birthub 360 palette (Azul Neon #00D4FF / Rosa Neon #FF2D9B / Dourado #FFC107) and typography (Sora / Inter / IBM Plex Mono).
    - **Step 3:** Wait for an Architect/Design Systems Engineer to approve the proposal.
    - **Step 4:** Once approved, the component must be developed inside `packages/ui`, strictly typed with TypeScript, tested, and inherently compliant with WCAG 2.2 AA (e.g., using `useAccessibility` or `.focus-visible-ring`).
 
