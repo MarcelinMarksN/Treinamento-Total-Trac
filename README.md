@@ -1,7 +1,7 @@
-# Portal de Onboarding ATLASGR — Protótipo (Fase 1)
+# Portal de Onboarding Corporativo — Protótipo (Fase 1)
 
 Protótipo de frontend do portal de onboarding e treinamento corporativo da
-ATLASGR (Atlas Segurança e Inteligência Logística). Construído em uma sessão
+empresa cliente. Construído em uma sessão
 de desenvolvimento assistido, a partir de materiais internos reais da empresa
 (organograma, política organizacional, manuais de checklist, cronograma de
 treinamentos) — ver [Escopo e fontes](#escopo-e-fontes) abaixo.
@@ -10,12 +10,12 @@ treinamentos) — ver [Escopo e fontes](#escopo-e-fontes) abaixo.
 
 ## O que está funcional
 
-- Landing institucional com o propósito, valores e logomarca real da ATLASGR.
+- Landing institucional com o propósito, valores e logomarca real da empresa cliente.
 - Cadastro obrigatório (LGPD) antes de acessar a trilha — dados ficam apenas
   no `localStorage` do navegador; não há backend nesta fase.
 - Trilha com os 15 módulos do onboarding: **3 módulos com conteúdo completo,
-  quiz e certificação** (Bem-vindo à ATLASGR, Gerenciamento de Risco, Software
-  Logístico/Sistema Atlas Connect); os demais 12 mostram o outline estruturado
+  quiz e certificação** (Bem-vindo à empresa, Gerenciamento de Risco, Software
+  Logístico/sistema do produto); os demais 12 mostram o outline estruturado
   ("em construção").
 - Glossário técnico com termos clicáveis (popover) usados nos módulos.
 - Quiz por módulo (5 perguntas, 70% para aprovar) e Prova Final (15 perguntas
@@ -70,5 +70,5 @@ components/   UI, layout, módulos, quiz, certificado, glossário
 content/      metadados dos 15 módulos, conteúdo completo dos 3 prontos,
               glossário, banco de questões
 lib/          store (Zustand), tipos, utilitários, gamificação
-public/brand/ logomarca oficial da ATLASGR (baixada de atlasgr.com.br)
+public/brand/ logomarca oficial da empresa cliente
 ```

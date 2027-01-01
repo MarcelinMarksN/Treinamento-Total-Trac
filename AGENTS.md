@@ -1,7 +1,7 @@
-# Diretrizes do Agente - TREINAMENTO-ATLASGR
+# Diretrizes do Agente - TREINAMENTO CORPORATIVO
 
 ## 1. Contexto do Projeto
-- Monorepo de Capacitação Corporativa (LMS) e Gestão de Conteúdos de Treinamento AtlasGR.
+- Monorepo de Capacitação Corporativa (LMS) e Gestão de Conteúdos de treinamento corporativo.
 
 ## 2. Regras de Código & Arquitetura Monorepo
 - Escreva código completo de nível de produção. NUNCA use comentários como `// TODO: implementar` ou omita trechos de código.
