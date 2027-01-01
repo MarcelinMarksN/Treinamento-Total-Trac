@@ -1,30 +1,34 @@
 :root {
-  --atlas-cor-laranja: #ff5618;
-  --atlas-cor-branco: #ffffff;
-  --atlas-cor-grafite: #333333;
-  --atlas-cor-amarelo: #ffc500;
-  --atlas-cor-laranja-medio: #ff8008;
-  --atlas-cor-laranja-apoio: #ff6b10;
+  /* Identidade visual Birthub 360 */
+  --birthub-azul: #00D4FF;
+  --birthub-azul-claro: #0284C7;
+  --birthub-rosa: #FF2D9B;
+  --birthub-rosa-claro: #D91B7C;
+  --birthub-dourado: #FFC107;
+  --birthub-canvas: #0D0D0D;
+  --birthub-surface: #14141A;
+  --birthub-ink: #F8F9FF;
+  --birthub-ink-claro: #0B132B;
 
-  --atlas-cor-fundo-claro: var(--atlas-cor-branco);
-  --atlas-cor-fundo-escuro: var(--atlas-cor-grafite);
-  --atlas-cor-texto: var(--atlas-cor-grafite);
-  --atlas-cor-acao: var(--atlas-cor-laranja);
-  --atlas-cor-destaque: var(--atlas-cor-amarelo);
+  --birthub-fundo-claro: #F8FAFC;
+  --birthub-fundo-escuro: var(--birthub-canvas);
+  --birthub-texto: var(--birthub-ink-claro);
+  --birthub-acao: var(--birthub-rosa-claro);
+  --birthub-destaque: var(--birthub-dourado);
 
-  --atlas-gradiente-superficie: linear-gradient(135deg, #ff5618 0%, #ff8008 58%, #ffc500 100%);
+  --birthub-gradiente-assinatura: linear-gradient(135deg, #00D4FF 0%, #FF2D9B 50%, #FFC107 100%);
+  --birthub-gradiente-acao: linear-gradient(135deg, #FF2D9B 0%, #00D4FF 100%);
 
-  --atlas-fonte-primaria: "Mont", "Montserrat", Arial, sans-serif;
-  --atlas-fonte-secundaria: "Montserrat", Arial, sans-serif;
-  --atlas-peso-light: 300;
-  --atlas-peso-regular: 400;
-  --atlas-peso-medium: 500;
-  --atlas-peso-semibold: 600;
-  --atlas-peso-bold: 700;
-  --atlas-peso-black: 900;
+  --birthub-fonte-display: "Sora", Arial, sans-serif;
+  --birthub-fonte-interface: "Inter", Arial, sans-serif;
+  --birthub-fonte-mono: "IBM Plex Mono", monospace;
+  --birthub-peso-regular: 400;
+  --birthub-peso-medium: 500;
+  --birthub-peso-semibold: 600;
+  --birthub-peso-bold: 700;
+  --birthub-peso-extrabold: 800;
 
-  --atlas-logo-minimo-simbolo: 14px;
-  --atlas-logo-minimo-principal: 56px;
-  --atlas-logo-minimo-assinatura: 114px;
+  --birthub-logo-minimo-simbolo: 14px;
+  --birthub-logo-minimo-principal: 56px;
+  --birthub-logo-minimo-assinatura: 114px;
 }
-

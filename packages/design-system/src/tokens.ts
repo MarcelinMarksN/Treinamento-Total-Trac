@@ -1,38 +1,42 @@
-export const TotalTracTokens = {
+export const BirthubTokens = {
   colors: {
     brand: {
-      primaryBlue: "#374898",
-      mediumBlue: "#008FCE",
-      darkBlue: "#2D3B78",
-      lightBlue: "#93DBF2",
-      darkestBlue: "#1E2F37",
+      azulNeon: "#00D4FF",
+      azulNeonLight: "#0284C7",
+      rosaNeon: "#FF2D9B",
+      rosaNeonLight: "#D91B7C",
+      douradoNeon: "#FFC107",
+      canvasDark: "#0D0D0D",
+      surfaceDark: "#14141A",
+      inkDark: "#F8F9FF",
+      inkLight: "#0B132B",
       white: "#FFFFFF",
     },
     primary: {
-      50: "#f0f2fb",
-      100: "#e4e8f7",
-      200: "#ccd6ef",
-      300: "#a8bce3",
-      400: "#7c9bd4",
-      500: "#5a7cc3",
-      600: "#374898", // Brand Primary Blue
-      700: "#344588",
-      800: "#2d3b78", // Brand Dark Blue
-      900: "#273363",
-      950: "#1e2f37", // Brand Darkest Blue
+      50: "#F0F9FF",
+      100: "#E0F2FE",
+      200: "#BAE6FD",
+      300: "#7DD3FC",
+      400: "#00D4FF",
+      500: "#0EA5E9",
+      600: "#0284C7", // Azul Neon (light, AA)
+      700: "#0369A1",
+      800: "#075985", // Azul escuro
+      900: "#0C4A6E",
+      950: "#0B132B", // Ink light
     },
     secondary: {
-      50: "#f0fafd",
-      100: "#e0f6fc",
-      200: "#b9ebfa",
-      300: "#93dbf2", // Brand Light Blue
-      400: "#44c6ec",
-      500: "#008fce", // Brand Medium Blue
-      600: "#007ab8",
-      700: "#006295",
-      800: "#00527c",
-      900: "#004568",
-      950: "#002c46",
+      50: "#FDF2F8",
+      100: "#FCE7F3",
+      200: "#FBCFE8",
+      300: "#F9A8D4", // Rosa claro
+      400: "#F472B6",
+      500: "#FF2D9B", // Rosa Neon
+      600: "#D91B7C",
+      700: "#BE185D",
+      800: "#9D174D",
+      900: "#831843",
+      950: "#500724",
     },
     neutral: {
       50: "#f6f6f6",
@@ -45,13 +49,14 @@ export const TotalTracTokens = {
       700: "#4f4f4f",
       800: "#454545",
       900: "#3d3d3d",
-      950: "#1e2f37",
+      950: "#0B132B",
     }
   },
   typography: {
     fontFamily: {
-      sans: "var(--font-fivo-sans), Roboto, sans-serif",
-      display: "var(--font-fivo-sans-display), Roboto, sans-serif",
+      sans: "var(--font-inter), Inter, sans-serif",
+      display: "var(--font-sora), Sora, sans-serif",
+      mono: "var(--font-plex-mono), 'IBM Plex Mono', monospace",
     },
     weights: {
       regular: "400",
