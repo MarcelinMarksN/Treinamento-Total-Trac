@@ -1,6 +1,6 @@
-# Manifesto de Fontes Total Track
+# Manifesto de Fontes do Produto
 
-## MÓDULO 00 — BEM-VINDO À TOTAL TRACK
+## MÓDULO 00 — BEM-VINDO AO PRODUTO
 Fonte: `V1 Apresentação geral-2.pdf`
 
 ## MÓDULO 01 — TOTAL AUTO 4G

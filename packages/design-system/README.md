@@ -1,7 +1,7 @@
-# ATLASGR TRAINING PLATFORM ENTERPRISE DESIGN SYSTEM 2026
+# TRAINING PLATFORM ENTERPRISE DESIGN SYSTEM 2026
 
 ## 1. Filosofia
-Este Design System atua como o "centro de comando corporativo moderno" da ATLASGR. Nossa filosofia se baseia em cinco pilares fundamentais:
+Este Design System atua como o "centro de comando corporativo moderno" da empresa cliente. Nossa filosofia se baseia em cinco pilares fundamentais:
 - **Clareza**: Interfaces devem ser óbvias e reduzir a carga cognitiva do usuário.
 - **Velocidade**: O sistema é otimizado para produtividade extrema (renderização < 3s).
 - **Storytelling**: O design guia o usuário pela plataforma, tornando a experiência de aprendizado contínua e imersiva.

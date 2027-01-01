@@ -4,7 +4,7 @@ How to contribute to the repository.
 
 ## Design System Governance
 
-To maintain the **ATLASGR TRAINING PLATFORM ENTERPRISE DESIGN SYSTEM 2026** as a premium, unified "modern corporate command center":
+To maintain the **TRAINING PLATFORM ENTERPRISE DESIGN SYSTEM 2026** as a premium, unified "modern corporate command center":
 
 1. **Reusability First**:
    - Before building any new component or applying custom Tailwind utility combinations, you **must** check `packages/ui` for an existing primitive or `apps/portal/components` for an existing pattern.
