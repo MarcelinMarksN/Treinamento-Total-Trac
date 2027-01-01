@@ -1,12 +1,12 @@
 # AUDITORIA DE DÍVIDA TÉCNICA, UX, UI E QUALIDADE VISUAL
-**Projeto**: Portal de Onboarding ATLASGR
+**Projeto**: Portal de Onboarding Corporativo
 **Fase Auditada**: Protótipo Inicial (Fase 1)
 **Nível de Confiança da Análise**: Alto. Baseado em inspeção direta de código (Next.js App Router, Tailwind CSS, Zustand, Arquitetura de Pastas e Componentes UI).
 
 ---
 
 ## 1. Resumo executivo
-A plataforma atual é um **protótipo puramente de interface (Frontend)** construído em Next.js. Embora apresente uma estrutura visual moderna com utilização do padrão corporativo "AtlasGR", ela carece inteiramente da infraestrutura técnica necessária para suportar uma operação Enterprise (backend, banco de dados persistente, microsserviços, inteligência artificial e autenticação real). Os dados transitam exclusivamente pelo `localStorage` do navegador, caracterizando uma arquitetura de alta fricção e alto risco para produção, resultando em uma Dívida Técnica crítica.
+A plataforma atual é um **protótipo puramente de interface (Frontend)** construído em Next.js. Embora apresente uma estrutura visual moderna com utilização do padrão corporativo da empresa cliente, ela carece inteiramente da infraestrutura técnica necessária para suportar uma operação Enterprise (backend, banco de dados persistente, microsserviços, inteligência artificial e autenticação real). Os dados transitam exclusivamente pelo `localStorage` do navegador, caracterizando uma arquitetura de alta fricção e alto risco para produção, resultando em uma Dívida Técnica crítica.
 
 A experiência do usuário (UX) e o Design System demonstram maturidade incipiente (Nível 2), com componentes sendo reaproveitados através de pacotes internos (e.g. `packages/ui`), mas exibindo problemas de interatividade simulada, mock-ups em dashboards (admin) e falta de robustez nas validações.
 
@@ -34,7 +34,7 @@ O produto atinge um estado **funcional para demonstração visual**, mas é **ab
 3. **Admin Dashboard Fake**: Painel Administrativo estruturado em cima de mockups e seeds de dados (`seedDemo.ts`), sem reflexo da realidade.
 4. **Acoplamento de Regra de Negócio na UI**: Funções complexas de "Gamificação" acopladas no store do frontend e chamadas em tempo de renderização.
 5. **Dívida de Conteúdo Estrutural**: 12 dos 15 módulos base estão apenas demarcados como "Em construção", limitando a utilidade efetiva da plataforma.
-6. **Maturidade de IA Inexistente**: Promessas de ferramentas de IA (Atlas Mentor, Sentinela, Guardião) são apenas views de demonstração sem integração com RAG, LangChain ou LLMs.
+6. **Maturidade de IA Inexistente**: Promessas de ferramentas de IA (Mentor de IA, Sentinela, Guardião) são apenas views de demonstração sem integração com RAG, LangChain ou LLMs.
 7. **Arquitetura de Busca Monolítica**: Busca global inexistente; busca de glossário feita estritamente no client-side (`Array.filter`).
 8. **Performance de Mídia**: Uso ineficiente de imagens e tags `<img>` clássicas no lugar de otimizações de bundle do Next.js.
 9. **Gerenciamento de Erros e Observabilidade nulos**: Não há logs estruturados, Sentry ou Datadog para tracking em frontend de possíveis erros de execução de estado.
@@ -193,7 +193,7 @@ Iniciar o setup da arquitetura de backend em um repositório isolado ou dentro d
 Ter toda a base de usuários e o rastreamento de progresso básicos validados por uma API rodando e armazenando dados corretamente, com Autenticação e Segurança (Role Based Access Control).
 
 ### Resultado esperado em 90 dias
-A plataforma ter se tornado o hub central, estável e livre de fake data do onboarding da ATLASGR. Todos os dados visuais serão um reflexo verdadeiro da telemetria da aplicação, e totalmente responsivos e acessíveis.
+A plataforma ter se tornado o hub central, estável e livre de fake data do onboarding da empresa cliente. Todos os dados visuais serão um reflexo verdadeiro da telemetria da aplicação, e totalmente responsivos e acessíveis.
 
 ### Nível de confiança da análise
 Alto. A análise percorreu exaustivamente a documentação do monorepo, logs de framework, arquitetura de pastas, o modelo de estado (Zustand), as telas e as UI libs.

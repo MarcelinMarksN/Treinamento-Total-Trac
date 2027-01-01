@@ -1,5 +1,5 @@
 # RELATÓRIO EXECUTIVO DE AUDITORIA FORENSE TÉCNICA
-**Projeto**: Portal de Onboarding ATLASGR
+**Projeto**: Portal de Onboarding Corporativo
 **Fase Auditada**: Protótipo Inicial (Fase 1)
 
 ## 1. Relatório Executivo
@@ -30,7 +30,7 @@ Foi conduzida a análise detalhada dos artefatos:
 | **Gamificação** | Completo | Simples | 🟡 Parcial | `lib/gamification.ts` | XP, Levels e Streak existem. Faltam lojas, moedas, patentes. |
 | **Certificado** | Completo | Sim | 🟡 Parcial | `components/certificate/generateCertificatePdf.ts` | PDF gerado (`pdf-lib`), Hash (`sha256Hex`), UUID (`genId`). Sem validação online. |
 | **Dashboard** | 6 Perfils | 2 | 🟡 Parcial | `app/dashboard/page.tsx`, `app/admin/page.tsx` | Admin utiliza seed data (`seedDemo.ts`). Gestor, RH e IA ausentes. |
-| **IA (Atlas Mentor, LLM, Vetores)** | Sim | Não | 🔴 Ausente | Raiz | Nenhuma biblioteca relacionada. |
+| **IA (Mentor de IA, LLM, Vetores)** | Sim | Não | 🔴 Ausente | Raiz | Nenhuma biblioteca relacionada. |
 | **Busca Global (CTRL+K, Módulos)** | Sim | Não | 🔴 Ausente | `app/` | Existe apenas a busca no glossário. |
 | **Backend & Banco de Dados** | NestJS/Prisma | NextJS/Mock | 🔴 Ausente | Raiz | Totalmente fake/inexistente. |
 | **Testes** | Unit/Integra/E2E | Unitário | 🟡 Parcial | `vitest.config.ts`, `lib/utils.test.ts` | 18 testes unitários rodando e passando. Sem E2E ou Integr. |
@@ -68,7 +68,7 @@ Foi conduzida a análise detalhada dos artefatos:
 
 ## 8. Roadmap de Evolução Enterprise
 - **Trimestre 1**: Estabelecimento da "Phase 0" da Inteligência Artificial (Scripts ETL, Embeddings OpenAI, Pinecone/Weaviate), gerando o RAG base.
-- **Trimestre 2**: Implementação de Busca Global (Elasticsearch / Algolia) e Atendimento Inteligente (Atlas Mentor AI).
+- **Trimestre 2**: Implementação de Busca Global (Elasticsearch / Algolia) e Atendimento Inteligente (Mentor de IA).
 - **Trimestre 3**: Evolução da Gamificação e Dashboard com Analytics real em tempo real, abrangendo visão de Gestor, RH e Instrutor.
 
 ## 9. Diagrama da Arquitetura Atual

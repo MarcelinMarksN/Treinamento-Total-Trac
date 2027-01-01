@@ -1,13 +1,13 @@
 # RELATÓRIO DO AGENTE AUDITOR E COMPARADOR DE MOTORES DE IA
 
 ## 1. Resumo Executivo
-A presente auditoria técnica foi realizada no repositório do "Portal de Onboarding ATLASGR". O objetivo desta análise é identificar os recursos de Inteligência Artificial existentes, avaliar sua eficácia e propor melhorias técnicas, arquiteturais e financeiras para a evolução do sistema.
+A presente auditoria técnica foi realizada no repositório do "Portal de Onboarding Corporativo". O objetivo desta análise é identificar os recursos de Inteligência Artificial existentes, avaliar sua eficácia e propor melhorias técnicas, arquiteturais e financeiras para a evolução do sistema.
 
 **Situação Atual:** Através da varredura de código (`package.json`, arquivos de configuração, diretórios de API e Frontend), bem como da leitura do documento de Auditoria Forense (`AUDITORIA_FORENSE.md`) presente no repositório, constatou-se de maneira conclusiva que **não existem recursos de Inteligência Artificial integrados ao código atualmente**. O projeto encontra-se na "Fase 1", operando como um protótipo estático de Frontend (Next.js) que utiliza `localStorage` para simular banco de dados e estado (via `zustand`).
 
 Entretanto, a documentação revela a intenção de evoluir a plataforma para um modelo *Enterprise* abrangendo:
 - "Phase 0 (Knowledge Engine, RAG, ETL)"
-- Busca Global (Elasticsearch / Algolia) e Atendimento Inteligente (Atlas Mentor AI).
+- Busca Global (Elasticsearch / Algolia) e Atendimento Inteligente (Mentor de IA).
 - Dashboard com IA para análise (Gestor, RH e Instrutor).
 
 Com base nestes requisitos mapeados na documentação de negócios e no potencial de um sistema de onboarding corporativo, este relatório detalha a recomendação dos modelos ideais que deverão ser implementados na arquitetura definitiva.
@@ -34,7 +34,7 @@ A persistência atual ocorre puramente via client-side (`localStorage`).
 
 ## 5. Mapa de Funcionalidades (Previsão de Implementação)
 As funcionalidades projetadas na documentação que exigirão motores de IA são:
-1. **Atlas Mentor AI (Chat de Atendimento/Onboarding):** IA generativa.
+1. **Mentor de IA (Chat de Atendimento/Onboarding):** IA generativa.
 2. **Knowledge Engine (Busca e RAG):** Modelos de embedding e processamento de RAG.
 3. **Análise de Dados de Dashboard:** Extração e interpretação analítica.
 4. **Extração de Conteúdo e ETL:** Processamento de documentos internos (PDFs) para gerar as trilhas de aprendizado e quizzes de forma automatizada.
@@ -46,7 +46,7 @@ A ausência total de infraestrutura é o principal problema. Se a IA for impleme
 - **Alucinação sem Validação (Alto):** Falta de uma camada de guarda (*guardrails*) no backend para filtrar respostas inadequadas do mentor para os colaboradores.
 
 ## 7. Pesquisa de Mercado
-Foram analisados os principais competidores do mercado atual para atender às necessidades corporativas do projeto ATLASGR:
+Foram analisados os principais competidores do mercado atual para atender às necessidades corporativas do projeto da empresa cliente:
 
 - **OpenAI (GPT-4o, GPT-4o-mini, text-embedding-3-small):** Ecossistema robusto, excelência em visão e preços extremamente competitivos no `mini`.
 - **Anthropic (Claude 3.5 Sonnet, Claude 3 Haiku):** Líderes em raciocínio, codificação e interpretação de grandes volumes de documentos (PDFs, relatórios) com baixíssima taxa de alucinação.
@@ -71,7 +71,7 @@ Foram analisados os principais competidores do mercado atual para atender às ne
 - **GPT-4o:** $5.00 / $15.00
 - **text-embedding-3-small (OpenAI):** $0.02
 
-### Cenário Simulado: Atlas Mentor AI (Atendimento Diário)
+### Cenário Simulado: Mentor de IA (Atendimento Diário)
 *Hipótese:* 10.000 interações por mês. Cada interação tem 2.000 tokens de input (histórico + contexto RAG) e 500 tokens de output.
 - Tokens Mensais de Input: 20 Milhões
 - Tokens Mensais de Output: 5 Milhões
@@ -86,7 +86,7 @@ Foram analisados os principais competidores do mercado atual para atender às ne
    - Output: 5 * $15.00 = $75.00
    - **Total Mensal:** $135.00 (aprox. R$ 742,50)
 
-**Conclusão Financeira:** Para atendimento (Atlas Mentor) e tarefas diárias de alto volume, o **GPT-4o-mini** oferece o melhor custo-benefício absoluto, custando 22x menos que os modelos premium. O uso de modelos premium (Claude 3.5 Sonnet) deve ser restrito a processamentos batch em background, como a extração e criação de módulos a partir de PDFs (ETL).
+**Conclusão Financeira:** Para atendimento (Mentor de IA) e tarefas diárias de alto volume, o **GPT-4o-mini** oferece o melhor custo-benefício absoluto, custando 22x menos que os modelos premium. O uso de modelos premium (Claude 3.5 Sonnet) deve ser restrito a processamentos batch em background, como a extração e criação de módulos a partir de PDFs (ETL).
 
 ## 10. Matriz de Pontuação
 
@@ -104,13 +104,13 @@ Foram analisados os principais competidores do mercado atual para atender às ne
 | Facilidade de implementação | 5% | 10 | 9 | 10 | 9 |
 | **Nota Ponderada** | **100%** | **9.60** | **8.55** | **8.85** | **8.60** |
 
-*Justificativa:* O GPT-4o-mini vence para o fluxo de conversação (Atlas Mentor) pelo imbatível custo operacional sem sacrifício expressivo de velocidade e estruturação de JSON.
+*Justificativa:* O GPT-4o-mini vence para o fluxo de conversação (Mentor de IA) pelo imbatível custo operacional sem sacrifício expressivo de velocidade e estruturação de JSON.
 
 ## 11. Recomendação por Funcionalidade
 
 | Funcionalidade | Modelo atual | Modelo recomendado | Alternativa | Motivo | Risco |
 |---|---|---|---|---|---|
-| **Atendimento (Atlas Mentor AI)** | Nenhum | GPT-4o-mini | Claude 3 Haiku | Melhor relação velocidade/custo/inteligência para chats transacionais. | Risco de fugir da *persona* se não houver um System Prompt restritivo. |
+| **Atendimento (Mentor de IA)** | Nenhum | GPT-4o-mini | Claude 3 Haiku | Melhor relação velocidade/custo/inteligência para chats transacionais. | Risco de fugir da *persona* se não houver um System Prompt restritivo. |
 | **Busca Semântica (Embeddings)** | Nenhum | text-embedding-3-small | Cohere English v3 | Menor custo de indexação do mercado, ideal para vetorializar todos os manuais (RAG). | Baixo risco. |
 | **Dashboard e Análise Comercial** | Nenhum | GPT-4o | Claude 3.5 Sonnet | Excelência em lidar com dados tabulares e outputs em JSON complexos para gerar insights no admin. | Custo pode escalar se alimentado com *tabelas brutas massivas* sem pré-processamento. |
 | **Extração de Docs (Criação de Módulos)**| Nenhum | Claude 3.5 Sonnet | GPT-4o | Domínio absoluto em leitura e raciocínio de contexto longo; evita perda de informações cruciais de cartilhas densas. | Baixo risco (operação em lote/background). |
@@ -136,9 +136,9 @@ Recomenda-se a implementação da seguinte arquitetura no backend (NestJS/Node.j
 - **Ação:** Criar o script ETL (Extract, Transform, Load) para ler os conteúdos da pasta `content/modules/` e convertê-los em *embeddings* usando `text-embedding-3-small`.
 - **Ação:** Armazenar os *embeddings* em um banco de dados vetorial local para desenvolvimento e na nuvem para produção.
 
-### P3 - Evolução Futura (Atlas Mentor AI)
+### P3 - Evolução Futura (Mentor de IA)
 - **Ação:** Criar a UI de chat no Frontend e conectá-la ao backend.
-- **Ação:** Configurar as ferramentas (*Tools*) para que a IA possa realizar buscas restritas à base de conhecimento da ATLASGR.
+- **Ação:** Configurar as ferramentas (*Tools*) para que a IA possa realizar buscas restritas à base de conhecimento da empresa cliente.
 
 ## 14. Riscos e Mitigações
 
@@ -153,7 +153,7 @@ Recomenda-se a implementação da seguinte arquitetura no backend (NestJS/Node.j
 
 - **Ações Imediatas (0-15 dias):** Implementação da arquitetura Monorepo com backend separado para ocultar lógicas secretas.
 - **30 dias:** Criação e integração do banco de dados relacional e banco vetorial; processamento dos módulos estáticos em vetores.
-- **60 dias:** Construção do componente Atlas Mentor AI em ambiente de homologação.
+- **60 dias:** Construção do componente Mentor de IA em ambiente de homologação.
 - **90 dias:** Liberação do painel de administração corporativo (Dashboard IA).
 
 ## 16. Fontes
@@ -192,7 +192,7 @@ Entrega o melhor balanço operacional do mercado atual para operações assíncr
 A lógica atual do estado no frontend (Zustand com persist local) deverá servir apenas para cache temporário; as validações de quizzes, emissão de certificados e *prompts* de IA devem ir obrigatoriamente para um backend autenticado (NestJS).
 
 ### Economia estimada
-- **Percentual:** Ao evitar usar o modelo Premium (GPT-4o ou Claude 3.5 Sonnet) no atendimento diário do Atlas Mentor e adotar o modelo Econômico (GPT-4o-mini), a economia mensal estimada nos custos de inferência de chat é de **mais de 90%** (de $135 para $6 no cenário simulado).
+- **Percentual:** Ao evitar usar o modelo Premium (GPT-4o ou Claude 3.5 Sonnet) no atendimento diário do Mentor de IA e adotar o modelo Econômico (GPT-4o-mini), a economia mensal estimada nos custos de inferência de chat é de **mais de 90%** (de $135 para $6 no cenário simulado).
 
 ### Ganho esperado
 - **Qualidade:** Respostas corporativas mais rápidas com baixa latência.

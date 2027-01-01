@@ -80,7 +80,7 @@ Os erros de build e linting foram 100% resolvidos. O painel administrativo agora
 ## 5. Build
 
 - **Comando:** `npm run build`
-  - **Resultado Final:** Sucesso. Pacotes construídos em ~36.4s, sem warnings e com compilação das páginas estáticas e da API perfeitas (`@atlasgr/portal` e `@atlasgr/api` passaram).
+  - **Resultado Final:** Sucesso. Pacotes construídos em ~36.4s, sem warnings e com compilação das páginas estáticas e da API perfeitas (os pacotes do portal e da API passaram).
 
 ## 6. Segurança
 
